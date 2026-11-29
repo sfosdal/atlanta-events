@@ -5494,6 +5494,194 @@
    "time": "20:00:00",
    "url": "http://www.variety-playhouse.com",
    "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nutcracker – (Northeast Atlanta Ballet)",
+   "date": "2026-11-28",
+   "time": "10:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nutcracker-neab-1",
+   "type": "concert"
+  },
+  {
+   "venue": "McCamish Pavilion",
+   "title": "Georgia Tech Yellow Jackets Mens Basketball vs. Alcorn State Braves Mens Basketball",
+   "date": "2026-11-28",
+   "time": "13:00:00",
+   "url": "https://ramblinwreck.com/sports/m-baskbl/schedule/",
+   "type": "sports"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "2nd Annual Voodoo LaGoonian",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/voodoo-visionary-lagoons-2nd-annual-voodoo-lagoonian-november-28-2026-730129",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Elf In Concert: Live With The Atlanta Symphony Orchestra",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/elf-in-concert-live-with-the-atlanta-georgia-11-28-2026/event/0E00646AE00DD0CC",
+   "type": "arts"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. Jacksonville Icemen",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-jacksonville-icemen-duluth-georgia-11-28-2026/event/0E0064C3DA462538",
+   "type": "sports"
+  },
+  {
+   "venue": "Tabernacle",
+   "title": "Story Of The Year & Silverstein: Camp Screamo Tour",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/story-of-the-year-silverstein-camp-atlanta-georgia-11-28-2026/event/0E0064F592547DFD",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:04:51.857Z",
+    "from": 56
+   }
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Robin Callaway",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/robin-callaway-atlanta-georgia-11-28-2026/event/0E00655DDFA7F763",
+   "type": "concert",
+   "tickets": {
+    "box": 264,
+    "resale": 0,
+    "checked": "2026-11-23T01:04:54.477Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Ellis Paul",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/oe824cf3efd4",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Professor Brian Cox - Emergence",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/professor-brian-cox-emergence-atlanta-georgia-11-28-2026/event/0E006336BAFE41A5",
+   "age21": true,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:05:14.648Z",
+    "from": 65.45
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Skyline Lounge Brian Cox",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/skyline-lounge-brian-cox-atlanta-georgia-11-28-2026/event/0E006336D99855E0",
+   "age21": true
+  },
+  {
+   "venue": "Terminal West",
+   "title": "American Aquarium",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1486983/american-aquarium-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Burlesque Karaoke: Holiday Edition (New Date)",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://app.opendate.io/e/burlesque-karaoke-holiday-edition-november-28-2026-791171",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Michelle Malone Band",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://eddiesattic.com/event/michelle-malone-band/",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Fetty Wap: Nostalgia Tour",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/fetty-wap-nostalgia-tour-atlanta-georgia-11-28-2026/event/0E0064ACD5624485",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T01:05:45.146Z",
+    "from": 51.28
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Pouya: The Foreverglades Tour",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/pouya-the-foreverglades-tour-atlanta-georgia-11-28-2026/event/0E0064C5AFADC77B",
+   "type": "concert",
+   "tickets": {
+    "box": 540,
+    "resale": 0,
+    "checked": "2026-11-23T01:05:48.931Z",
+    "from": 35
+   }
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Corey Holcomb 5150 Show: Live Podcast",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/corey-holcomb-5150-show-live-podcast-atlanta-georgia-11-28-2026/event/0E006522D8493B83",
+   "age21": true,
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-10-15T21:22:01.025Z"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "The SteelDrivers",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "http://www.variety-playhouse.com",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Gimme Gimme Disco | 18+",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/gimme-gimme-disco-18-atlanta-georgia-11-28-2026/event/0E00651FD401DBEC",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "No New Friends: A Drake Experience",
+   "date": "2026-11-28",
+   "time": "23:45",
+   "url": "https://www.sobatl.com/full-events-calendar#section-2874230",
+   "type": "concert"
   }
  ]
 }
