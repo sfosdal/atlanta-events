@@ -5682,6 +5682,95 @@
    "time": "23:45",
    "url": "https://www.sobatl.com/full-events-calendar#section-2874230",
    "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nutcracker – (Northeast Atlanta Ballet)",
+   "date": "2026-11-29",
+   "time": "14:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nutcracker-neab-1",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Elf In Concert: Live With The Atlanta Symphony Orchestra",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/elf-in-concert-live-with-the-atlanta-georgia-11-29-2026/event/0E00646AE010D0D1",
+   "type": "arts"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. Jacksonville Icemen",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-jacksonville-icemen-duluth-georgia-11-29-2026/event/0E0064C3DA492541",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:26:44.490Z",
+    "from": 23
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Merry Mighty MO and More! presented by Georgia Natural Gas",
+   "date": "2026-11-29",
+   "time": "16:00",
+   "url": "https://www.foxtheatre.org/events/detail/merry-mighty-mo-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Kristian Bush & Friends",
+   "date": "2026-11-29",
+   "time": "18:00",
+   "url": "https://eddiesattic.com/event/kristian-bush-friends/",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Beartooth: Pure Ecstasy World Tour",
+   "date": "2026-11-29",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-atlanta-georgia-11-29-2026/event/0E0064AEAF84DDE1",
+   "type": "concert"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Alex Jean",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1634213/alex-jean-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Men Without Hats",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/men-without-hats-atlanta-georgia-11-29-2026/event/0E0064F8B3DE9A89",
+   "type": "concert"
+  },
+  {
+   "venue": "Vinyl",
+   "title": "Amg Presents: Bigbabygucci - Before The Paint Dries Tour",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/amg-presents-bigbabygucci-before-the-paint-atlanta-georgia-11-29-2026/event/0E00654CD31CECAB",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-24T17:39:03.960Z"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Kristian Bush & Friends",
+   "date": "2026-11-29",
+   "time": "20:15",
+   "url": "https://eddiesattic.com/event/kristian-bush-friends-2/",
+   "type": "concert"
   }
  ]
 }
