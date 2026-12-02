@@ -5822,6 +5822,58 @@
    "time": "23:59",
    "url": "https://www.cobbenergycentre.com/events/detail/black-friday-deals",
    "type": "arts"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "[POSTPONED] Wild 'N Out Live",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://www.statefarmarena.com/events/detail/nick-cannon-wild-n-out-live-next-generation-atlanta-georgia-tickets-2026-12-01",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Pretty Sick",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/pretty-sick-atlanta-georgia-12-01-2026/event/0E0064F5EACD531D",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Montell Fish",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/montell-fish-atlanta-georgia-12-01-2026/event/0E00650EFA859CD3",
+   "type": "concert",
+   "tickets": {
+    "box": 483,
+    "resale": 0,
+    "checked": "2026-11-25T00:36:02.185Z",
+    "from": 36
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "The E.A.V. Trio: In the Moment",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://eddiesattic.com/event/the-e-a-v-trio-in-the-moment/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vinyl",
+   "title": "ezcodylee",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/ezcodylee-atlanta-georgia-12-01-2026/event/0E006532B5C7C8E8",
+   "type": "concert",
+   "tickets": {
+    "box": 163,
+    "resale": 0,
+    "checked": "2026-11-25T00:36:04.943Z",
+    "from": 20
+   }
   }
  ]
 }
