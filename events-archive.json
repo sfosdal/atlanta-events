@@ -5874,6 +5874,112 @@
     "checked": "2026-11-25T00:36:04.943Z",
     "from": 20
    }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. South Carolina Stingrays",
+   "date": "2026-12-02",
+   "time": "10:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-south-carolina-stingrays-duluth-georgia-12-02-2026/event/0E0064C3DA4C2543",
+   "type": "sports"
+  },
+  {
+   "venue": "Gateway Center Arena",
+   "title": "College Park Skyhawks vs. Maine Celtics",
+   "date": "2026-12-02",
+   "time": "11:00:00",
+   "url": "https://www.ticketmaster.com/college-park-skyhawks-vs-maine-celtics-college-park-georgia-12-02-2026/event/0E00651BD86A8CDD",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:40:56.061Z",
+    "from": 14.05
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "East Blue: Bringing in the Holiday Season",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/east-blue-bringing-in-the-holiday-season/",
+   "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nativity Ballet presented by Sugarloaf Performing Arts",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nativity-ballet-2",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "The Musical Box proudly presents …And Then There WAS…PHIL",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1434896/the-musical-box-proudly-presents-and-then-there-wasphil-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Terminal West",
+   "title": "Yuki Chiba / First North America Headline Tour",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1509966/yuki-chiba-first-north-america-headline-tour-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Indiana Pacers",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-indiana-pacers-atlanta-georgia-12-02-2026/event/0E00650592595254",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:47:04.096Z",
+    "from": 26.9
+   }
+  },
+  {
+   "venue": "Center Stage",
+   "title": "toomanystrikers",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/toomanystrikers-atlanta-georgia-12-02-2026/event/0E006553D0C6B423",
+   "type": "concert",
+   "tickets": {
+    "box": 137,
+    "resale": 0,
+    "checked": "2026-11-25T00:40:58.661Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Aisle 5",
+   "title": "midwxst",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.eventim.us/event/tickets/707449",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "An Evening with Rolling Jane and Kelsey Keith",
+   "date": "2026-12-02",
+   "time": "21:15",
+   "url": "https://eddiesattic.com/event/an-evening-with-rolling-jane-and-kelsey-keith/",
+   "type": "concert"
   }
  ]
 }
