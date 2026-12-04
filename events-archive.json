@@ -5980,6 +5980,105 @@
    "time": "21:15",
    "url": "https://eddiesattic.com/event/an-evening-with-rolling-jane-and-kelsey-keith/",
    "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Atomic Lush with special guests The Muckers",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "url": "https://eddiesattic.com/event/atomic-lush-with-special-guests-the-muckers-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "UpTempo Teen Night",
+   "date": "2026-12-03",
+   "time": "18:45",
+   "url": "",
+   "type": "arts"
+  },
+  {
+   "venue": "The Eastern",
+   "title": "Jon Pardi, Carter Faith & Corey Kent",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1676772/jon-pardi-carter-faith-corey-kent-tickets",
+   "status": "cancelled",
+   "type": "concert",
+   "statusSince": "2026-11-19T17:39:16.519Z"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Kandy Rain Musical Experience Featuring Dreek Jones, KriSean Woods, K'Lor, Anya Dessalines, Prynce Rose, Hooper James",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/kandy-rain-musical-experience-december-03-2026-731034",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Ovrkast. - Still Striking Tour",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/ovrkast-still-striking-tour-atlanta-georgia-12-03-2026/event/0E006538DE86B3DC",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "LAYA | Lipstick N Leather",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/laya-lipstick-n-leather-atlanta-georgia-12-03-2026/event/0E006562E79CFDD2",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "The Moth Mainstage in Atlanta",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-moth-mainstage-in-atlanta-atlanta-georgia-12-03-2026/event/0E0064D7BD1CC408",
+   "type": "arts"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Shakey Graves",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1438101/shakey-graves-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Music from Carmen and Roméo and Juliet",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/music-from-carmen-and-romeo-and-atlanta-georgia-12-03-2026/event/0E0064D8A6769E4E",
+   "type": "arts"
+  },
+  {
+   "venue": "The Loft",
+   "title": "Lavender & Velvet: Live In Atl",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lavender-velvet-live-in-atl-atlanta-georgia-12-03-2026/event/0E006555C37AEED8",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Reeves Album Release Show w/ Adeline Hill + Well Kept",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "url": "https://eddiesattic.com/event/reeves-album-release-show-w-adeline-hill-well-kept/",
+   "type": "concert"
   }
  ]
 }
