@@ -6079,6 +6079,167 @@
    "time": "21:00",
    "url": "https://eddiesattic.com/event/reeves-album-release-show-w-adeline-hill-well-kept/",
    "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "State Champs - moved from Tabernacle",
+   "date": "2026-12-04",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/state-champs-moved-from-tabernacle-atlanta-georgia-12-04-2026/event/0E0065780651F32F",
+   "type": "concert",
+   "tickets": {
+    "box": 648,
+    "resale": 0,
+    "checked": "2026-12-02T20:31:35.950Z",
+    "from": 35
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Grant Lee-Phillips",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/grant-lee-phillips-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Pierce The Horizon: A Metalcore Tribute with support from Nick Nasty and I The Martyr",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/pierce-the-horizon-a-metalcore-tribute-december-04-2026-742845",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Philadelphia 76ers",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-philadelphia-76ers-atlanta-georgia-12-04-2026/event/0E006505925D525E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Prime Video"
+    ]
+   }
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Matteo Lane: We Gotta Catch Up!",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/matteo-lane-we-gotta-catch-up-atlanta-georgia-12-04-2026/event/0E006494ED9012F9",
+   "type": "arts"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Atlanta Cup 2026",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-atlanta-cup-2026-duluth-georgia-12-04-2026/event/0E006529E48654CD",
+   "type": "sports",
+   "status": "cancelled",
+   "statusSince": "2026-11-05T02:27:02.044Z"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Peace Cult",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/peace-cult-atlanta-georgia-12-04-2026/event/0E00656398527E17",
+   "type": "concert",
+   "tickets": {
+    "box": 185,
+    "resale": 0,
+    "checked": "2026-12-04T23:16:39.168Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Maria Bamford",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/maria-bamford-atlanta-georgia-12-04-2026/event/0E006442CD877F51",
+   "type": "arts"
+  },
+  {
+   "venue": "The Eastern",
+   "title": "AHEE",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1559316/ahee-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Rumours ATL: A Fleetwood Mac Tribute",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1602504/rumours-atl-a-fleetwood-mac-tribute-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Akeem Ali",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/akeem-ali-atlanta-georgia-12-04-2026/event/0E00647EABF29083",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 135,
+    "checked": "2026-12-04T23:17:21.818Z",
+    "from": 40
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Loft",
+   "title": "Rexv2",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/rexv2-atlanta-georgia-12-04-2026/event/0E006555D49D2E14",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-25T17:38:56.228Z",
+   "tickets": {
+    "box": 516,
+    "resale": 0,
+    "checked": "2026-11-19T22:18:15.451Z",
+    "from": 26
+   }
+  },
+  {
+   "venue": "Vinyl",
+   "title": "Eddie And The Getaway",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/eddie-and-the-getaway-atlanta-georgia-12-04-2026/event/0E0064DDCC02B80B",
+   "type": "concert",
+   "tickets": {
+    "box": 46,
+    "resale": 0,
+    "checked": "2026-12-04T23:17:33.423Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Amplify Presents: Forever 27, A Tribute to Music’s Most Infamous Club",
+   "date": "2026-12-04",
+   "time": "21:15",
+   "url": "https://eddiesattic.com/event/amplify-presents-forever-27-a-tribute-to-musics-most-infamous-club/",
+   "type": "concert"
   }
  ]
 }
