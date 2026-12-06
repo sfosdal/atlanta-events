@@ -6240,6 +6240,302 @@
    "time": "21:15",
    "url": "https://eddiesattic.com/event/amplify-presents-forever-27-a-tribute-to-musics-most-infamous-club/",
    "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas The Night Before...",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "url": "https://www.foxtheatre.org/events/detail/twas-the-night-before-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-05-2026/event/0E006474CA08E771",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:17:53.507Z",
+    "from": 90.1
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nutcracker presented by Gwinnett Ballet Theatre",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nutcracker-gbt-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Mercedes-Benz Stadium",
+   "title": "2026 SEC Championship Game: Georgia vs Texas",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/2026-sec-championship-game-georgia-vs-atlanta-georgia-12-05-2026/event/0E0064DDB3A2962A",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-26T01:39:02.938Z",
+    "from": 365.04
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "The Mad Hatters",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://eddiesattic.com/event/the-mad-hatters-4/",
+   "type": "concert"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Senses Fail Presents Still Searching",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/senses-fail-presents-still-searching-atlanta-georgia-12-05-2026/event/0E0064CBB153D288",
+   "type": "concert",
+   "tickets": {
+    "box": 628,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:15.983Z",
+    "from": 30.1
+   }
+  },
+  {
+   "venue": "The Loft",
+   "title": "Junhee Vvip Add-on",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/junhee-vvip-addon-atlanta-georgia-12-05-2026/event/0E006564EFF96C8F",
+   "tickets": {
+    "box": 94,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:17.974Z",
+    "from": 100
+   }
+  },
+  {
+   "venue": "The Loft",
+   "title": "JUNHEE VIP-Add on",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/junhee-vipadd-on-atlanta-georgia-12-05-2026/event/0E006564EF0F696E",
+   "tickets": {
+    "box": 86,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:20.688Z",
+    "from": 70
+   }
+  },
+  {
+   "venue": "The Loft",
+   "title": "JUNHEE Selfi Add-on",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/junhee-selfi-addon-atlanta-georgia-12-05-2026/event/0E006564F57D8311",
+   "tickets": {
+    "box": 156,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:23.153Z",
+    "from": 51
+   }
+  },
+  {
+   "venue": "The Loft",
+   "title": "Junhee World Domination CH. 02 U.S",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/junhee-world-domination-ch-02-us-atlanta-georgia-12-05-2026/event/0E006564EC90617E",
+   "type": "concert",
+   "tickets": {
+    "box": 508,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:25.482Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "The Loft",
+   "title": "Junhee Silver VIP",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/junhee-silver-vip-atlanta-georgia-12-05-2026/event/0E006564F2717595",
+   "tickets": {
+    "box": 79,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:27.906Z",
+    "from": 130
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-05-2026/event/0E006474CA0CE777",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:48.099Z",
+    "from": 90.1
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Skyline Lounge Nutcracker",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/skyline-lounge-nutcracker-atlanta-georgia-12-05-2026/event/0E006515D83C9B99",
+   "age21": true,
+   "tickets": {
+    "box": 5,
+    "resale": 0,
+    "checked": "2026-12-04T23:18:50.759Z",
+    "from": 55
+   }
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "nimino: keep me awake tour",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1617120/nimino-keep-me-awake-tour-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "A Candlelight Christmas with Erick Baker",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://eddiesattic.com/event/a-candlelight-christmas-with-erick-baker/",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Lil Baby: Fresh Prince of Atlanta Birthday Celebration",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lil-baby-fresh-prince-of-atlanta-atlanta-georgia-12-05-2026/event/0E00653CB0ACAC5D",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:19:10.799Z",
+    "from": 244.46
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Music from Carmen and Roméo and Juliet",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/music-from-carmen-and-romeo-and-atlanta-georgia-12-05-2026/event/0E0064D8A6799E54",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:19:30.936Z",
+    "from": 64.1
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Martin Lawrence with Nate Jackson, Desi Banks and more!",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/martin-lawrence-with-nate-jackson-desi-duluth-georgia-12-05-2026/event/0E0064F5E0FC3CE9",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:19:51.187Z",
+    "from": 59.15
+   }
+  },
+  {
+   "venue": "Tabernacle",
+   "title": "An Intimate Evening with Tamar & Friends",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-friends-atlanta-georgia-12-05-2026/event/0E0065240D14B240",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:20:11.217Z",
+    "from": 73.94
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Akeem Ali",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/akeem-ali-atlanta-georgia-12-05-2026/event/0E0065392BDF1910",
+   "type": "concert",
+   "tickets": {
+    "box": 37,
+    "resale": 0,
+    "checked": "2026-12-04T23:20:13.143Z",
+    "from": 37
+   }
+  },
+  {
+   "venue": "Vinyl",
+   "title": "Lil Nakur & Gorilla Glue",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lil-nakur-gorilla-glue-atlanta-georgia-12-05-2026/event/0E0065729FE28D6C",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 18,
+    "checked": "2026-12-04T23:20:15.786Z",
+    "from": 102
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "K-Pop Club Night | 18+",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/kpop-club-night-18-atlanta-georgia-12-05-2026/event/0E006550FA971742",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Curtis Roland, Goodell, BCP, Dionamic, and Devin Smith",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://app.opendate.io/e/coco-chaos-december-05-2026-760943",
+   "type": "concert"
   }
  ]
 }
