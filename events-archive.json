@@ -6536,6 +6536,173 @@
    "time": "22:00",
    "url": "https://app.opendate.io/e/coco-chaos-december-05-2026-760943",
    "type": "concert"
+  },
+  {
+   "venue": "Mercedes-Benz Stadium",
+   "title": "Atlanta Falcons v Detroit Lions",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-falcons-v-detroit-lions-atlanta-georgia-12-06-2026/event/0E00647F8E206D8F",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBS"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:20:56.114Z",
+    "from": 230.4
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "The Oddities Museum: Holiday Oddities Market",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-oddities-museum-holiday-oddities-market-atlanta-georgia-12-06-2026/event/0E006556B113CD02",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Family Concert: Winter Wonderland",
+   "date": "2026-12-06",
+   "time": "13:30:00",
+   "url": "https://www.ticketmaster.com/family-concert-winter-wonderland-atlanta-georgia-12-06-2026/event/0E0064FCE126DEB9",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T20:38:36.648Z",
+    "from": 28.05
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-06-2026/event/0E006474CA11E785",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:21:56.564Z",
+    "from": 95.2
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nutcracker presented by Gwinnett Ballet Theatre",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nutcracker-gbt-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Family Concert: Winter Wonderland",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/family-concert-winter-wonderland-atlanta-georgia-12-06-2026/event/0E0064FCE127DEBB",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:22:16.713Z",
+    "from": 28.05
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "The Mike Shaw Quartet",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "url": "https://eddiesattic.com/event/the-mike-shaw-quartet/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-06",
+   "time": "17:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Jarvis Taylor",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/jarvis-taylor-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nativity Ballet presented by Sugarloaf Performing Arts",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nativity-ballet-2",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Lowlight: Masq Intern Showcase",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lowlight-masq-intern-showcase-atlanta-georgia-12-06-2026/event/0E00656DC62EE97C",
+   "type": "concert",
+   "tickets": {
+    "box": 228,
+    "resale": 0,
+    "checked": "2026-12-04T23:22:18.890Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "Vinyl",
+   "title": "YOSHI",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/yoshi-atlanta-georgia-12-06-2026/event/0E00650CA0B296F3",
+   "type": "concert",
+   "tickets": {
+    "box": 186,
+    "resale": 0,
+    "checked": "2026-12-04T23:22:21.316Z",
+    "from": 40
+   }
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Lil Baby: Fresh Prince of Atlanta Birthday Celebration",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lil-baby-fresh-prince-of-atlanta-atlanta-georgia-12-06-2026/event/0E006546B512E89C",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:17:19.599Z",
+    "from": 135.15
+   }
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Tyla - The A*POP World Tour",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",
+   "type": "concert"
   }
  ]
 }
