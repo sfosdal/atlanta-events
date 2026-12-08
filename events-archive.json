@@ -6703,6 +6703,77 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",
    "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Gwinnett Technical College 2026 Graduation",
+   "date": "2026-12-07",
+   "time": "11:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/gwinnett-technical-college-2026-graduation",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Eddie’s Attic Songwriters Open Mic Night",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/eddies-attic-songwriters-open-mic-night-134/",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Matt Fraser - America's Top Medium",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/matt-fraser-americas-top-medium-atlanta-georgia-12-07-2026/event/0E006535FF073ABF",
+   "age21": true
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Elon Gold's Hanukkah Tour 2026",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-atlanta-georgia-12-07-2026/event/0E0065057AC23702",
+   "type": "arts"
+  },
+  {
+   "venue": "Terminal West",
+   "title": "Temples",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1404502/temples-tickets",
+   "status": "postponed",
+   "type": "concert",
+   "statusSince": "2026-11-30T17:39:09.582Z"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Ax and the Hatchetmen",
+   "date": "2026-12-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/ax-and-the-hatchetmen-atlanta-georgia-12-07-2026/event/0E0064AE9604A607",
+   "type": "concert",
+   "tickets": {
+    "box": 105,
+    "resale": 37,
+    "checked": "2026-12-07T23:37:20.783Z",
+    "from": 32
+   }
+  },
+  {
+   "venue": "Vinyl",
+   "title": "Lil Nakur & Gorilla Glue",
+   "date": "2026-12-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lil-nakur-gorilla-glue-atlanta-georgia-12-07-2026/event/0E006577AA895AE8",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 14,
+    "checked": "2026-12-07T22:50:30.832Z",
+    "from": 31.25
+   },
+   "soldOut": true
   }
  ]
 }
