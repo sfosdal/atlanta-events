@@ -6774,6 +6774,112 @@
     "from": 31.25
    },
    "soldOut": true
+  },
+  {
+   "venue": "Mercedes-Benz Stadium",
+   "title": "GHSA Flag Football State Championship Presented by Alfa Insurance",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://mercedesbenzstadium.com/events/ghsa-flag-football-state-championship-presented-by-alfa-insurance",
+   "type": "sports"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Jack Blocker",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/jake-blocker/",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "NBA Cup Semifinals: Hawks vs Celtics",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/nba-cup-semifinals-hawks-vs-celtics-atlanta-georgia-12-08-2026/event/0E00657EABC75C53",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Prime Video"
+    ],
+    "radio": [
+     "ERADM"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T01:05:48.674Z",
+    "from": 36.25
+   }
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Sabaton: Legends on Tour",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sabaton-legends-on-tour-atlanta-georgia-12-08-2026/event/0E006329A34D31F8",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-19T23:15:53.378Z",
+    "from": 158.7
+   }
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Sunshine Benzi -  Miss Bellum Tour ",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/sunshine-benzi-miss-bellum-tour-atlanta-georgia-12-08-2026/event/0E00653CC641DE9E",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-14T17:38:52.795Z"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Turnover - Down On Earth Tour",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/turnover-down-on-earth-tour-atlanta-georgia-12-08-2026/event/0E0064D2F15321C2",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T20:56:49.022Z",
+    "from": 67.85
+   }
+  },
+  {
+   "venue": "Terminal West",
+   "title": "Venna",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1551453/venna-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Cherry Orchard Festival Presents: Formidable! Aznavour (FR)",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/cherry-orchard-festival-presents-formidable-aznavour-atlanta-georgia-12-08-2026/event/0E0064F8CD32CC75",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:40:00.282Z",
+    "from": 90.6
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "AMAYO (formerly of Antibalas)",
+   "date": "2026-12-08",
+   "time": "21:15",
+   "url": "https://eddiesattic.com/event/amayo-formerly-of-antibalas/",
+   "type": "concert"
   }
  ]
 }
