@@ -6880,6 +6880,129 @@
    "time": "21:15",
    "url": "https://eddiesattic.com/event/amayo-formerly-of-antibalas/",
    "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Kingdom of Giants",
+   "date": "2026-12-09",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/kingdom-of-giants-atlanta-georgia-12-09-2026/event/0E0064FEE1D8F1BF",
+   "type": "concert",
+   "tickets": {
+    "box": 153,
+    "resale": 0,
+    "checked": "2026-12-09T02:42:46.303Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "The Eastern",
+   "title": "Rene Vaca & That Mexican OT",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1609031/rene-vaca-that-mexican-ot-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Joe Alterman’s Holiday Jazz Show",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/joe-alterman-15/",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "David Ryan Harris with special guest Ian Elliott - Night 1 - Solo Performance",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/david-ryan-harris-night-1-solo-december-09-2026-745425",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "A Charlie Brown Christmas - Live On Stage!",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/a-charlie-brown-christmas-live-on-atlanta-georgia-12-09-2026/event/0E0064E8E5A359D4",
+   "type": "concert"
+  },
+  {
+   "venue": "McCamish Pavilion",
+   "title": "Georgia Tech Yellow Jackets Mens Basketball vs. Citadel Bulldogs Basketball",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://ramblinwreck.com/sports/m-baskbl/schedule/",
+   "type": "sports"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Tabernacle",
+   "title": "Pal Atlanta Presents - Guns N' Hoses",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/pal-atlanta-presents-guns-n-hoses-atlanta-georgia-12-09-2026/event/0E006546D6255687",
+   "type": "sports"
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Stephen Wilson Jr. - Gary The Torch Tour",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/stephen-wilson-jr-gary-the-torch-atlanta-georgia-12-09-2026/event/0E00646C935560A9",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:43:31.769Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Tommy Emmanuel, CGP - Living In The Light Tour",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1425490/tommy-emmanuel-cgp-living-in-the-light-tour-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Terminal West",
+   "title": "The Lemon Twigs",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1562174/the-lemon-twigs-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Samantha Fish",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/samantha-fish-atlanta-georgia-12-09-2026/event/0E00651BDC699DCF",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:43:51.888Z",
+    "from": 53.8
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Mel Bryant & the Mercy Makers w/ special guest Ash Tuesday",
+   "date": "2026-12-09",
+   "time": "21:00",
+   "url": "https://eddiesattic.com/event/mel-bryant-the-mercy-makers-w-special-guest-ash-tuesday/",
+   "type": "concert"
   }
  ]
 }
