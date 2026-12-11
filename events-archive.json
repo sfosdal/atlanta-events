@@ -7003,6 +7003,170 @@
    "time": "21:00",
    "url": "https://eddiesattic.com/event/mel-bryant-the-mercy-makers-w-special-guest-ash-tuesday/",
    "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Michael Smoak – The Purpose Progression: Understanding Your “Why”",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/michael-smoak-the-purpose-progression-understanding-your-why/",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Pentatonix",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.statefarmarena.com/events/detail/pentatonix-christmas-in-the-city-tour-tickets-atlanta-georgia-2026-12-10",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "David Ryan Harris with special guest Backslash - Night 2 - Full Band",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/david-ryan-harris-night-2-full-band-december-10-2026-788287",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "\"The Apothecary\" Neo Soul, R&B, and Alt World Showcase with Made It To Fall, Iterations, and Nu Wine",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/the-apothecary-neo-soul-r-b-and-alt-world-showcase-december-10-2026-795789",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Gianmarco Soresi: The Misery Loves Tour",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/gianmarco-soresi-the-misery-loves-tour-atlanta-georgia-12-10-2026/event/0E0064D020C1CB6F",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Thunderstruck | AC/DC Tribute",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/thunderstruck-acdc-tribute-atlanta-georgia-12-10-2026/event/0E006555C8C4F692",
+   "type": "concert",
+   "tickets": {
+    "box": 224,
+    "resale": 0,
+    "checked": "2026-12-10T00:33:10.034Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Colour Revolt",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/colour-revolt-atlanta-georgia-12-10-2026/event/0E006515E91FDF1F",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Cam Kirk Studios: Night School Final Exam",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/cam-kirk-studios-night-school-final-atlanta-georgia-12-10-2026/event/0E00653CC775E233",
+   "type": "arts",
+   "tickets": {
+    "box": 861,
+    "resale": 0,
+    "checked": "2026-12-10T00:33:32.409Z",
+    "from": 9.5
+   }
+  },
+  {
+   "venue": "The Eastern",
+   "title": "ROA",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1593446/roa-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Takuya Nakamura",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1600684/takuya-nakamura-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Christmas with the ASO",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-10-2026/event/0E0064ADD97899F7",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:33:52.623Z",
+    "from": 108.35
+   }
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Jason Bonham's Led Zeppelin Evening",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-atlanta-georgia-12-10-2026/event/0E00652EE675D6B4",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:34:12.857Z",
+    "from": 77.51
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Vinyl",
+   "title": "Sundy Best",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/sundy-best-atlanta-georgia-12-10-2026/event/0E006548E77C7339",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-10T17:41:38.335Z",
+   "tickets": {
+    "box": 228,
+    "resale": 0,
+    "checked": "2026-12-08T20:53:13.794Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Station 11",
+   "title": "For Players Only",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b04f2898a1320000125b916",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "David Penn and CreativeTone Live at Eddie’s Attic!",
+   "date": "2026-12-10",
+   "time": "21:15",
+   "url": "https://eddiesattic.com/event/david-penn-and-creativetone-live-at-eddies-attic-2/",
+   "type": "concert"
   }
  ]
 }
