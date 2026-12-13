@@ -7373,6 +7373,287 @@
    "url": "https://www.ticketmaster.com/gianmarco-soresi-the-misery-loves-tour-atlanta-georgia-12-11-2026/event/0E006554126350D7",
    "age21": true,
    "type": "arts"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas The Night Before...",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://www.foxtheatre.org/events/detail/twas-the-night-before-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Mercedes-Benz Stadium",
+   "title": "2026 Cricket Celebration Bowl presented by Toyota",
+   "date": "2026-12-12",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/2026-cricket-celebration-bowl-presented-by-atlanta-georgia-12-12-2026/event/0E006530BF5231A6",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:48:04.394Z",
+    "from": 45.32
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-12-2026/event/0E006474CA19E795",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:48:24.591Z",
+    "from": 87
+   }
+  },
+  {
+   "venue": "Gateway Center Arena",
+   "title": "Ballislife & One on One Championship Present: The Throne",
+   "date": "2026-12-12",
+   "time": "14:30:00",
+   "url": "https://www.ticketmaster.com/ballislife-one-on-one-championship-present-college-park-georgia-12-12-2026/event/0E006563D750FAF9",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:48:44.632Z",
+    "from": 62.87
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nutcracker presented by Gwinnett Ballet Theatre",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nutcracker-gbt-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Christmas with the ASO",
+   "date": "2026-12-12",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-12-2026/event/0E0064ADD97999FC",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:49:04.838Z",
+    "from": 81.9
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-12",
+   "time": "16:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "The Cleverlys",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://eddiesattic.com/event/the-cleverlys-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Loft",
+   "title": "Earlybirds Club - 80s Night",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/earlybirds-club-80s-night-atlanta-georgia-12-12-2026/event/0E00654CDB74147F",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 377,
+    "resale": 0,
+    "checked": "2026-12-10T01:49:06.911Z",
+    "from": 26.5
+   }
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Reppa Ton with ItsCakess, Seline Haze, Mike Dyl, and Rey Morado",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/reppa-ton-december-12-2026-761747",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Frankly Scarlet Holiday Bash",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/frankly-scarlet-holiday-bash-december-12-2026-797648",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Arrival",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-arrival-duluth-georgia-12-12-2026/event/0E006537BC85BFBB",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:49:27.136Z",
+    "from": 49.55
+   }
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Friendship & Charlotte Cornfield",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/friendship-charlotte-cornfield-atlanta-georgia-12-12-2026/event/0E0064EAEDCA3CF0",
+   "type": "concert",
+   "tickets": {
+    "box": 121,
+    "resale": 0,
+    "checked": "2026-12-10T01:49:29.749Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "BrOasis - Oasis Tribute",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://www.axs.com/events/1498548/broasis-oasis-tribute-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-12-2026/event/0E006474CA1EE7A0",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:49:49.927Z",
+    "from": 87
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Skyline Lounge Nutcracker",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/skyline-lounge-nutcracker-atlanta-georgia-12-12-2026/event/0E006515D8409BD9",
+   "age21": true,
+   "tickets": {
+    "box": 26,
+    "resale": 0,
+    "checked": "2026-12-10T01:49:52.549Z",
+    "from": 55
+   }
+  },
+  {
+   "venue": "The Eastern",
+   "title": "Club 1BD ft. Durand Bernarr",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1694849/club-1bd-ft-durand-bernarr-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Christmas with the ASO",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-12-2026/event/0E0064ADD97A9A05",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:50:12.712Z",
+    "from": 49.95
+   }
+  },
+  {
+   "venue": "Tabernacle",
+   "title": "Thievery Corporation - 30th Anniversary Tour",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/thievery-corporation-30th-anniversary-tour-atlanta-georgia-12-12-2026/event/0E00652FD529C985",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:50:32.891Z",
+    "from": 50.75
+   }
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Eric Benét: You Do Tour",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/eric-benet-you-do-tour-atlanta-georgia-12-12-2026/event/0E00653D19FB1455",
+   "type": "concert"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Chris Mitchell Jazz Presents: Begging for Sax Tour",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/chris-mitchell-jazz-presents-begging-for-atlanta-georgia-12-12-2026/event/0E00647FB004C958",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:51:12.912Z",
+    "from": 78.35
+   }
+  },
+  {
+   "venue": "Vinyl",
+   "title": "Hannah Wicklund",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/hannah-wicklund-atlanta-georgia-12-12-2026/event/0E006532CD3FFD4C",
+   "type": "concert",
+   "tickets": {
+    "box": 269,
+    "resale": 0,
+    "checked": "2026-12-10T01:51:15.842Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Angie Aparo",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://eddiesattic.com/event/angie-aparo-9/",
+   "type": "concert"
+  },
+  {
+   "venue": "Believe Music Hall",
+   "title": "DRINKURWATER (18+ Event)",
+   "date": "2026-12-12",
+   "time": "22:00:00",
+   "url": "https://www.believeatl.com/"
   }
  ]
 }
