@@ -7654,6 +7654,201 @@
    "date": "2026-12-12",
    "time": "22:00:00",
    "url": "https://www.believeatl.com/"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-13-2026/event/0E006474CA22E7A8",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:07:38.015Z",
+    "from": 87
+   }
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Christmas with the ASO",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-13-2026/event/0E0064ADD97B9A0F",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T22:17:44.001Z",
+    "from": 66.65
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-duluth-georgia-12-13-2026/event/0E00650786114C1D",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:08:18.365Z",
+    "from": 99
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Twas the Night Before by Cirque du Soleil",
+   "date": "2026-12-13",
+   "time": "17:00:00",
+   "url": "https://www.foxtheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "ATL Collective Presents: A Very 90’s Mariah Holiday",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://eddiesattic.com/event/atl-collective-presents-a-very-90s-mariah-holiday-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Underoath - Define the Great Line 20th Anniversary Tour",
+   "date": "2026-12-13",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/underoath-define-the-great-line-20th-atlanta-georgia-12-13-2026/event/0E0064C8F3D566BF",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Insomnium & Amorphis",
+   "date": "2026-12-13",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/insomnium-amorphis-atlanta-georgia-12-13-2026/event/0E006518C00CCFAA",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Tomorrow's Problem + Fudge with Sweet Tea Pedigree",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/tomorrow-s-problem-fudge-december-13-2026-745428",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-13",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-13-2026/event/0E006474CA27E7AD",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:09:18.735Z",
+    "from": 49.4
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-13",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-duluth-georgia-12-13-2026/event/0E00650786584C58",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:09:38.914Z",
+    "from": 64
+   }
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Smith & Myers",
+   "date": "2026-12-13",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/smith-myers-atlanta-georgia-12-13-2026/event/0E00652AC907EC1D",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:09:58.987Z",
+    "from": 48.89
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Melvin Jones and Friends",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://eddiesattic.com/event/melvin-jones-and-friends/",
+   "type": "concert"
+  },
+  {
+   "venue": "Tabernacle",
+   "title": "The Kickback Presents HXG & Anycia",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-kickback-presents-hxg-anycia-atlanta-georgia-12-13-2026/event/0E0065848B1B513A",
+   "type": "concert"
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Lazer Dim 700",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lazer-dim-700-atlanta-georgia-12-13-2026/event/0E00655CA6B28AF8",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-26T17:38:44.901Z",
+   "tickets": {
+    "box": 992,
+    "resale": 0,
+    "checked": "2026-11-20T21:03:52.362Z",
+    "from": 27
+   }
+  },
+  {
+   "venue": "The Loft",
+   "title": "Thee Sinseers: Love Stories Tour",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/thee-sinseers-love-stories-tour-atlanta-georgia-12-13-2026/event/0E0064FDC2CDA795",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 28,
+    "checked": "2026-12-10T02:10:12.695Z",
+    "from": 62
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Vinyl",
+   "title": "XEEM: Live in Atlanta",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/xeem-live-in-atlanta-atlanta-georgia-12-13-2026/event/0E006563DF6921E5",
+   "type": "concert",
+   "tickets": {
+    "box": 278,
+    "resale": 0,
+    "checked": "2026-12-10T02:10:15.266Z",
+    "from": 22.25
+   }
   }
  ]
 }
