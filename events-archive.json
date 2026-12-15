@@ -7849,6 +7849,22 @@
     "checked": "2026-12-10T02:10:15.266Z",
     "from": 22.25
    }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Eddie’s Attic Songwriters Open Mic Night",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://eddiesattic.com/event/eddies-attic-songwriters-open-mic-night-135/",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Munday Night Live ft. Mudy, DJ Richiee, Ryka Universe, Dono, & Josh Waters",
+   "date": "2026-12-14",
+   "time": "21:00",
+   "url": "https://eddiesattic.com/event/munday-night-live-ft-mudy-dj-richiee-ryka-universe-dono-josh-waters/",
+   "type": "concert"
   }
  ]
 }
