@@ -7865,6 +7865,46 @@
    "time": "21:00",
    "url": "https://eddiesattic.com/event/munday-night-live-ft-mudy-dj-richiee-ryka-universe-dono-josh-waters/",
    "type": "concert"
+  },
+  {
+   "venue": "Mercedes-Benz Stadium",
+   "title": "GHSA State Championship",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://mercedesbenzstadium.com/events/ghsa-state-championship-2",
+   "type": "sports"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Mike Cooley (of Drive-By Truckers)",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.eddiesattic.com/event/mike-cooley-of-drive-by-truckers-5/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Dizzy Sunfist",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.masqueradeatlanta.com/events/dizzy-sunfist/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Mrs. Doubtfire",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "url": "https://www.foxtheatre.org/events/detail/mrs-doubtfire",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Mike Cooley (of Drive-By Truckers)",
+   "date": "2026-12-15",
+   "time": "21:15",
+   "url": "https://www.eddiesattic.com/event/mike-cooley-of-drive-by-truckers-7/",
+   "type": "concert"
   }
  ]
 }
