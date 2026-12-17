@@ -7905,6 +7905,88 @@
    "time": "21:15",
    "url": "https://www.eddiesattic.com/event/mike-cooley-of-drive-by-truckers-7/",
    "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Bodysnatcher",
+   "date": "2026-12-16",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/bodysnatcher-atlanta-georgia-12-16-2026/event/0E0064FEB521A4AC",
+   "type": "concert",
+   "tickets": {
+    "box": 193,
+    "resale": 0,
+    "checked": "2026-12-15T07:16:22.536Z",
+    "from": 30
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. South Carolina Stingrays",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-south-carolina-stingrays-duluth-georgia-12-16-2026/event/0E0064C3DA4F2550",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:16:42.760Z",
+    "from": 23.95
+   }
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Lucy Bedroque",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lucy-bedroque-atlanta-georgia-12-16-2026/event/0E006503E093D4E3",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:16:47.248Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Mike Cooley (of Drive-By Truckers)",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.eddiesattic.com/event/mike-cooley-of-drive-by-truckers-6/",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Mrs. Doubtfire",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.foxtheatre.org/events/detail/mrs-doubtfire",
+   "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Symphony Orchestra: Holiday Showcase",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.gassouthdistrict.com/events/detail/atlanta-symphony-orchestra-around-town-holiday-showcase",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Kristin Chenoweth With The Atlanta Symphony Orchestra",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/kristin-chenoweth-with-the-atlanta-symphony-atlanta-georgia-12-16-2026/event/0E006530A822D82E",
+   "type": "arts"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Matisyahu : Festival of Lights Tour",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1605465/matisyahu-festival-of-lights-tour-tickets",
+   "type": "concert"
   }
  ]
 }
