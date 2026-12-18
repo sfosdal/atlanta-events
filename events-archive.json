@@ -7987,6 +7987,108 @@
    "time": "20:00",
    "url": "https://www.axs.com/events/1605465/matisyahu-festival-of-lights-tour-tickets",
    "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Holiday Cabaret with John Newsome + Hari Gopal (Early Show + Late Show)",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://app.opendate.io/s/holiday-cabaret-363",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "A Charlie Brown Christmas featuring The Kyle Bryant Trio",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.eddiesattic.com/event/a-charlie-brown-christmas-featuring-the-kyle-bryant-trio-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nutcracker presented by Gwinnett Ballet Theatre",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nutcracker-gbt-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Lady Radiator",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lady-radiator-atlanta-georgia-12-17-2026/event/0E00653EF3CBA2AF",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:24:47.722Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Eastern",
+   "title": "XLOV",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.axs.com/events/1701012/xlov-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Mrs. Doubtfire",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.foxtheatre.org/events/detail/mrs-doubtfire",
+   "type": "concert"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Funky Dineva Live - The Encore (18+)",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/funky-dineva-live-the-encore-18-atlanta-georgia-12-17-2026/event/0E00656BBDB7685F",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Kevin Scott's All Star Holiday Revival",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1622821/kevin-scotts-all-star-holiday-revival-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Terminal West",
+   "title": "Emancipator \"Chrysalis Tour\"",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1540214/emancipator-chrysalis-tour-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Handel's Messiah",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/handels-messiah-atlanta-georgia-12-17-2026/event/0E0064ADDA779D33",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T16:48:50.796Z",
+    "from": 55.1
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "A Charlie Brown Christmas featuring The Kyle Bryant Trio",
+   "date": "2026-12-17",
+   "time": "21:15",
+   "url": "https://www.eddiesattic.com/event/a-charlie-brown-christmas-featuring-the-kyle-bryant-trio-4/",
+   "type": "concert"
   }
  ]
 }
