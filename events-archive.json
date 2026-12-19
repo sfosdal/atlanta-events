@@ -8089,6 +8089,192 @@
    "time": "21:15",
    "url": "https://www.eddiesattic.com/event/a-charlie-brown-christmas-featuring-the-kyle-bryant-trio-4/",
    "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Xmas Extravaganza w Ryan Horne, Nathan Angelo, Micah Dalton & Jonathan Rich",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "url": "https://www.eddiesattic.com/event/xmas-extravaganza-w-ryan-horne-nathan-angelo-micah-dalton-jonathan-rich-13/",
+   "type": "concert"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Zarna Garg: Million Dollar Excuses",
+   "date": "2026-12-18",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-atlanta-georgia-12-18-2026/event/0E00648EE205E63E",
+   "type": "arts"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Noreh",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/noreh-december-18-2026-754571",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-greenville-swamp-rabbits-duluth-georgia-12-18-2026/event/0E0064C3DA512561",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:33:48.394Z",
+    "from": 23.95
+   }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Mrs. Doubtfire",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.foxtheatre.org/events/detail/mrs-doubtfire",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Scott Bradlees Postmodern Jukebox - The Future Is Vintage World Tour",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-atlanta-georgia-12-18-2026/event/0E00649EFBCB137B",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-18-2026/event/0E006474CA2BE7BD",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:34:28.745Z",
+    "from": 83.95
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Skyline Lounge Nutcracker",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/skyline-lounge-nutcracker-atlanta-georgia-12-18-2026/event/0E006515D8449BE8",
+   "age21": true,
+   "tickets": {
+    "box": 28,
+    "resale": 0,
+    "checked": "2026-12-15T07:34:31.339Z",
+    "from": 55
+   }
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "An Evening With Microwave",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/an-evening-with-microwave-atlanta-georgia-12-18-2026/event/0E006589CB2EE884",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:37:02.206Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Center Stage",
+   "title": "2026 ONEUS World Tour: Full Moon",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/2026-oneus-world-tour-full-center-stage-theater-tickets/14291754",
+   "type": "concert"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Cracker",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1559272/cracker-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Terminal West",
+   "title": "Tana: Welcome To Atlanta",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1693936/tana-welcome-to-atlanta-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Tabernacle",
+   "title": "Key Glock - Big5 Live!",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/key-glock-big5-live-atlanta-georgia-12-18-2026/event/0E006557C937E4ED",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:34:51.536Z",
+    "from": 100.17
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "The NU-METAL Party | 18+",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-numetal-party-18-atlanta-georgia-12-18-2026/event/0E006554E9D7CF56",
+   "type": "concert",
+   "tickets": {
+    "box": 21,
+    "resale": 0,
+    "checked": "2026-12-15T07:34:53.990Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Vinyl",
+   "title": "ILUKA",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/iluka-atlanta-georgia-12-18-2026/event/0E00652BE4507520",
+   "type": "concert",
+   "tickets": {
+    "box": 72,
+    "resale": 0,
+    "checked": "2026-12-15T07:34:56.299Z",
+    "from": 17
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Xmas Extravaganza w Ryan Horne, Nathan Angelo, Micah Dalton & Jonathan Rich",
+   "date": "2026-12-18",
+   "time": "20:30",
+   "url": "https://www.eddiesattic.com/event/xmas-extravaganza-w-ryan-horne-nathan-angelo-micah-dalton-jonathan-rich-14/",
+   "type": "concert"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Zarna Garg: Million Dollar Excuses",
+   "date": "2026-12-18",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-atlanta-georgia-12-18-2026/event/0E006512DF2FF131",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-28T01:05:01.686Z",
+    "from": 114.45
+   }
   }
  ]
 }
