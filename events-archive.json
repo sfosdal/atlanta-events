@@ -8275,6 +8275,261 @@
     "checked": "2026-11-28T01:05:01.686Z",
     "from": 114.45
    }
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Mrs. Doubtfire",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://www.foxtheatre.org/events/detail/mrs-doubtfire",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-19-2026/event/0E006474CA2FE7CA",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:20:41.403Z",
+    "from": 87
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "The Nutcracker presented by Gwinnett Ballet Theatre",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/the-nutcracker-gbt-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Xmas Extravaganza w Ryan Horne, Nathan Angelo, Micah Dalton & Jonathan Rich",
+   "date": "2026-12-19",
+   "time": "17:30",
+   "url": "https://www.eddiesattic.com/event/xmas-extravaganza-w-ryan-horne-nathan-angelo-micah-dalton-jonathan-rich-15/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Heal The Hurt",
+   "date": "2026-12-19",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/heal-the-hurt-atlanta-georgia-12-19-2026/event/0E006511929D5C05",
+   "type": "concert",
+   "tickets": {
+    "box": 170,
+    "resale": 0,
+    "checked": "2026-12-19T00:20:43.497Z",
+    "from": 22
+   }
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Nacho Redondo: Terapia de Grupo",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1512032/nacho-redondo-terapia-de-grupo-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Tand with The Fixins",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/tand-december-19-2026-749110",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Smith's Olde Bar",
+   "title": "Wax Monkey",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/wax-monkey-december-19-2026-788625",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Orlando Magic",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-orlando-magic-atlanta-georgia-12-19-2026/event/0E00650592625266",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:21:03.710Z",
+    "from": 44.45
+   }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-greenville-swamp-rabbits-duluth-georgia-12-19-2026/event/0E0064C3DA542570",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:21:23.962Z",
+    "from": 23.95
+   }
+  },
+  {
+   "venue": "Gateway Center Arena",
+   "title": "LOVB Atlanta v San Francisco Signal",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lovb-atlanta-v-san-francisco-signal-college-park-georgia-12-19-2026/event/0E006557EB9D4B62",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:21:43.989Z",
+    "from": 14.2
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-19-2026/event/0E006474CA34E7D4",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:22:04.203Z",
+    "from": 83.95
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Skyline Lounge Nutcracker",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/skyline-lounge-nutcracker-atlanta-georgia-12-19-2026/event/0E006515D8499BF8",
+   "age21": true,
+   "tickets": {
+    "box": 2,
+    "resale": 0,
+    "checked": "2026-12-19T00:22:06.866Z",
+    "from": 55
+   }
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Celtic Woman: Silver Bells Christmas Tour 2026 With The ASO",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/celtic-woman-silver-bells-christmas-tour-atlanta-georgia-12-19-2026/event/0E0064BAEA1A3949",
+   "type": "concert"
+  },
+  {
+   "venue": "Tabernacle",
+   "title": "Penelope Road",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/penelope-road-atlanta-georgia-12-19-2026/event/0E00652AA8AFAB9B",
+   "type": "concert"
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Yacht Rock Revue - The 18th Annual Yacht Rock Holiday Special",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/yacht-rock-revue-the-18th-annual-atlanta-georgia-12-19-2026/event/0E006519CE44EF8B",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:23:07.224Z",
+    "from": 47.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Jupiter Coyote",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jupiter-coyote-atlanta-georgia-12-19-2026/event/0E0065081D709231",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-13T01:03:36.221Z",
+    "from": 67.85
+   }
+  },
+  {
+   "venue": "Center Stage",
+   "title": "Hoodrich Pablo Juan",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/hoodrich-pablo-juan-atlanta-georgia-12-19-2026/event/0E00651FEE16247C",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-10T17:41:38.335Z",
+   "tickets": {
+    "box": 959,
+    "resale": 4,
+    "checked": "2026-12-09T01:00:14.591Z",
+    "from": 37
+   }
+  },
+  {
+   "venue": "Vinyl",
+   "title": "Manic Wave",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/manic-wave-atlanta-georgia-12-19-2026/event/0E00653DAFECCEB1",
+   "type": "concert",
+   "tickets": {
+    "box": 273,
+    "resale": 0,
+    "checked": "2026-12-19T00:23:40.167Z",
+    "from": 16
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Xmas Extravaganza w Ryan Horne, Nathan Angelo, Micah Dalton & Jonathan Rich",
+   "date": "2026-12-19",
+   "time": "20:30",
+   "url": "https://www.eddiesattic.com/event/xmas-extravaganza-w-ryan-horne-nathan-angelo-micah-dalton-jonathan-rich-16/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "The Taylor Party: Taylor Swift Night | 18+",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/the-taylor-party-taylor-swift-night-atlanta-georgia-12-19-2026/event/0E0064EFEF211BEC",
+   "type": "concert"
+  },
+  {
+   "venue": "The Eastern",
+   "title": "After The Masked Ball",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://www.axs.com/events/1666227/after-the-masked-ball-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Ascension: A Goth Industrial Night",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://www.masqueradeatlanta.com/events/ascension-a-goth-industrial-night-6/",
+   "type": "concert"
   }
  ]
 }
