@@ -8530,6 +8530,159 @@
    "time": "22:00",
    "url": "https://www.masqueradeatlanta.com/events/ascension-a-goth-industrial-night-6/",
    "type": "concert"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Mrs. Doubtfire",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "url": "https://www.foxtheatre.org/events/detail/mrs-doubtfire",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-20-2026/event/0E006474CA38E7DC",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:49:08.996Z",
+    "from": 87
+   }
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Celtic Woman: Silver Bells Christmas Tour 2026 With The ASO",
+   "date": "2026-12-20",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/celtic-woman-silver-bells-christmas-tour-atlanta-georgia-12-20-2026/event/0E0064BAEA8A3B13",
+   "type": "concert"
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "Atlanta Gladiators vs. Greenville Swamp Rabbits",
+   "date": "2026-12-20",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-gladiators-vs-greenville-swamp-rabbits-duluth-georgia-12-20-2026/event/0E0064C3DA57257B",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-16T00:11:12.827Z",
+    "from": 20
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Sarah Potenza w/ special guest David Robert King",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "url": "https://www.eddiesattic.com/event/sarah-potenza-w-special-guest-david-robert-king/",
+   "type": "concert"
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Grief Sucks: A One Man Show By Kevonstage (16+) Early Show",
+   "date": "2026-12-20",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/grief-sucks-a-one-man-show-atlanta-georgia-12-20-2026/event/0E0064F7DBFF2E1B",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "John Burke and the Superstratum Orchestra Annual Winter Concert",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "url": "https://www.eddiesattic.com/event/john-burke-and-the-superstratum-orchestra-annual-winter-concert-3/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Masquerade",
+   "title": "Maylene and the Sons of Disaster",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/maylene-and-the-sons-of-disaster-atlanta-georgia-12-20-2026/event/0E00653DE7F6960B",
+   "type": "concert"
+  },
+  {
+   "venue": "Variety Playhouse",
+   "title": "Holiday Hootenanny 15 - A Benefit for Atlanta Habitat for Humanity",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1607409/holiday-hootenanny-15-a-benefit-for-atlanta-habitat-for-humanity-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "State Farm Arena",
+   "title": "Atlanta Hawks vs. Oklahoma City Thunder",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-hawks-vs-oklahoma-city-thunder-atlanta-georgia-12-20-2026/event/0E00650592665274",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:42:06.777Z",
+    "from": 35.1
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-20",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-20-2026/event/0E006474CA3DE7E1",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:42:26.978Z",
+    "from": 102.1
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Skyline Lounge Nutcracker",
+   "date": "2026-12-20",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/skyline-lounge-nutcracker-atlanta-georgia-12-20-2026/event/0E006515D84F9C00",
+   "age21": true,
+   "tickets": {
+    "box": 22,
+    "resale": 0,
+    "checked": "2026-12-20T20:42:29.620Z",
+    "from": 55
+   }
+  },
+  {
+   "venue": "Buckhead Theatre",
+   "title": "Grief Sucks: A One Man Show By KevOnStage",
+   "date": "2026-12-20",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/grief-sucks-a-one-man-show-atlanta-georgia-12-20-2026/event/0E0064E9CD0E1AF7",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Coca-Cola Roxy",
+   "title": "Meek Mill: Dream Chasers Nights",
+   "date": "2026-12-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/meek-mill-dream-chasers-nights-atlanta-georgia-12-20-2026/event/0E00655014BFA848",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-25T17:38:56.228Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-20T22:15:32.000Z",
+    "from": 176.1
+   }
   }
  ]
 }
