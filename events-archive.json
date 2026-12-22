@@ -8683,6 +8683,28 @@
     "checked": "2026-11-20T22:15:32.000Z",
     "from": 176.1
    }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Eddie’s Attic Songwriters Open Mic Night",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://www.eddiesattic.com/event/eddies-attic-songwriters-open-mic-night-136/",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Leslie Odom, Jr. - The Christmas Tour 2026",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/leslie-odom-jr-the-christmas-tour-atlanta-georgia-12-21-2026/event/0E006490F0E31D83",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T00:50:41.712Z",
+    "from": 164.15
+   }
   }
  ]
 }
