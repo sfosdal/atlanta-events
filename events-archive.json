@@ -8705,6 +8705,102 @@
     "checked": "2026-12-14T00:50:41.712Z",
     "from": 164.15
    }
+  },
+  {
+   "venue": "Gas South Arena",
+   "title": "A Christmas Carol Reimagined",
+   "date": "2026-12-22",
+   "time": "14:00",
+   "url": "https://www.gassouthdistrict.com/events/detail/a-christmas-carol-reimagined-dec-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-22",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-22-2026/event/0E006474CA41E7E9",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:59:59.225Z",
+    "from": 87
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Joe Gransden & His Little Big Band with Special Guest Lavahi – “Sing Me a Song for Christmas”",
+   "date": "2026-12-22",
+   "time": "18:30",
+   "url": "https://www.eddiesattic.com/event/joe-gransden-his-little-big-band-with-special-guest-lavahi-sing-me-a-song-for-christmas/",
+   "type": "concert"
+  },
+  {
+   "venue": "McCamish Pavilion",
+   "title": "Georgia Tech Yellow Jackets Mens Basketball vs. Longwood Lancers Mens Basketball",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://ramblinwreck.com/sports/m-baskbl/schedule/",
+   "type": "sports"
+  },
+  {
+   "venue": "Fox Theatre",
+   "title": "Straight No Chaser",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.foxtheatre.org/events",
+   "type": "concert"
+  },
+  {
+   "venue": "Atlanta Symphony Hall",
+   "title": "Leslie Odom, Jr. - The Christmas Tour 2026",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/leslie-odom-jr-the-christmas-tour-atlanta-georgia-12-22-2026/event/0E006490F2BE2136",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T00:55:33.751Z",
+    "from": 164.15
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Atlanta Ballet Presents The Nutcracker",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-atlanta-georgia-12-22-2026/event/0E006474CA46E7F4",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:00:39.557Z",
+    "from": 102.1
+   }
+  },
+  {
+   "venue": "Cobb Energy Centre",
+   "title": "Skyline Lounge Nutcracker",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/skyline-lounge-nutcracker-atlanta-georgia-12-22-2026/event/0E006515D8539C0C",
+   "age21": true,
+   "tickets": {
+    "box": 18,
+    "resale": 0,
+    "checked": "2026-12-20T21:00:42.038Z",
+    "from": 55
+   }
+  },
+  {
+   "venue": "Eddie's Attic",
+   "title": "Joe Gransden & His Little Big Band with Special Guest Lavahi – “Sing Me a Song for Christmas”",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "url": "https://www.eddiesattic.com/event/joe-gransden-his-little-big-band-with-special-guest-lavahi-sing-me-a-song-for-christmas-2/",
+   "type": "concert"
   }
  ]
 }
